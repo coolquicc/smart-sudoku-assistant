@@ -1,0 +1,38 @@
+﻿# SmartSodoku .gitignore
+
+# 用户游戏存档（包含个人游戏进度，不应公开）
+SmartSodoku-save-*.json
+
+# 截图与临时文件
+*.bak
+*.tmp
+*.log
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Codex / AI 助手本地配置
+.codex/
+.agents/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 构建输出（如未来有）
+dist/
+build/
+node_modules/
